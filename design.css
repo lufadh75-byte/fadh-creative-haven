@@ -1,0 +1,135 @@
+body {
+    background-color: #f3f0ff;
+    color: #251640;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #6842ff;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+    text-shadow: 0 0 12px #45f5c4;
+}
+
+nav {
+    background-color: #251640;
+    padding: 12px;
+    text-align:right;
+}
+
+nav a {
+    color: #45f5c4;
+    margin: 10px;
+}
+
+main {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main div {
+    background-color: #fbfaff;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding: 20px;
+}
+
+h2 {
+    color: #6842ff;
+    text-shadow: 0 0 8px #b8aaff;
+}
+
+h3 {
+    color: #4730a8;
+}
+
+p {
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #251640;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #45f5c4;
+}
+body {
+    background-image: url("fadh-haven-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.web-image {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin-left: 0;
+    margin-right: 0;
+}
+.profile-image 
+   { width: 180px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+.skill-image {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+.side-by-side {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.side-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.side-by-side .profile-image,
+.side-by-side .skill-image {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    float: none;
+}
+
+@media (max-width: 600px) {
+    .side-by-side {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+.site-header {
+    background-image: url("topbanner.png");
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+    min-height: 260px;
+    padding: 24px;
+    text-align: left;
+}
+
+.site-header .header-logo {
+    width: 90px;
+    height: auto;
+    margin: 0;
+    float: none;
+}
